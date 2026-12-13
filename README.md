@@ -1,1 +1,1 @@
-# final-project
+# Final Project - Git and GitHub
